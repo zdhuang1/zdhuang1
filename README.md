@@ -15,4 +15,4 @@ I'm a CS student at UC San Diego who also studies design. I build web apps where
 TypeScript · React · Next.js · Tailwind · Sass · Supabase/Postgres · Playwright · Vitest · Figma
 
 ### Reach me
-[LinkedIn]([your LinkedIn URL]) · [your email]
+[LinkedIn](https://www.linkedin.com/in/zachdhuang/) · zadahu@gmail.com
